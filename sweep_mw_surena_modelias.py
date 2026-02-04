@@ -73,7 +73,7 @@ freqs_fit = np.linspace(freqs[0], Freqs[-1],1000)
 p0 = [np.argmin(main_data),4.5,0.17,np.max(main_data)]
 popt0, perr0 =  curve_fit(simple_gauss,freqs,main_data,p0)
 Fit = simple_gauss(freqs_fit,*popt0)
-
+"hello"
 a,b,c,d = popt0
 
 ################## plot
